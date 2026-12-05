@@ -1,0 +1,12 @@
+---DANH SACH DIEM SINH VIEN---
+SV01 - Nguyen An - 7.75 - Kha
+SV02 - Tran Binh - 6.75 - Kha
+SV03 - Le Chi - 9.25 - Gioi
+SV04 - Pham Dung - 5.5 - Trung binh
+SV05 - Hoang Giang - 4.5 - Yeu
+
+--- SINH VIEN CO DIEM CAO NHAT ---
+Ma SV: SV03
+Ho ten: Le Chi
+Diem trung binh: 9.25
+Xep loai: Gioi
